@@ -71,5 +71,5 @@ We may update this privacy statement to reflect changes to our information pract
 If we make material changes to how we use Personal Information collected from children under age 13, we will notify parents by email in order to obtain verifiable parental consent for the new uses of the child's Personal Information.
  
 7 Contact us
-We welcome your comments or questions regarding this Privacy Policy. Please e-mail us at superleodev@gmail.com.
+We welcome your comments or questions regarding this Privacy Policy. Please e-mail us at superleohelper@gmail.com.
  
